@@ -10,7 +10,12 @@
   "modules-left": [
     "hyprland/workspaces#numbered",
     "custom/ws-sep",
-    "hyprland/workspaces#scratch",
+    // Scratchpads: one module each so this list sets the bar order
+    "hyprland/workspaces#home",
+    "hyprland/workspaces#mail",
+    "hyprland/workspaces#messages",
+    "hyprland/workspaces#passwords",
+    "hyprland/workspaces#spotify",
   ],
   "modules-center": ["hyprland/window"],
   "style": ["style.css", "network.css", "first-limit.css", "audio.css"],
@@ -32,15 +37,34 @@
     "interval": "once",
     "tooltip": false,
   },
-  "hyprland/workspaces#scratch": {
-    "format": "{icon}",
+  "hyprland/workspaces#home": {
+    "format": "Home",
     "show-special": true,
-    "ignore-workspaces": ["^[0-9]+$"],
-    "format-icons": {
-      "messages": "M",
-      "mail": "G",
-      "passwords": "P",
-    },
+    "ignore-workspaces": ["^(?!(special:)?home$).*$"],
+    "on-click": "activate",
+  },
+  "hyprland/workspaces#mail": {
+    "format": "Gmail",
+    "show-special": true,
+    "ignore-workspaces": ["^(?!(special:)?mail$).*$"],
+    "on-click": "activate",
+  },
+  "hyprland/workspaces#messages": {
+    "format": "Messages",
+    "show-special": true,
+    "ignore-workspaces": ["^(?!(special:)?messages$).*$"],
+    "on-click": "activate",
+  },
+  "hyprland/workspaces#passwords": {
+    "format": "Password",
+    "show-special": true,
+    "ignore-workspaces": ["^(?!(special:)?passwords$).*$"],
+    "on-click": "activate",
+  },
+  "hyprland/workspaces#spotify": {
+    "format": "Spotify",
+    "show-special": true,
+    "ignore-workspaces": ["^(?!(special:)?spotify$).*$"],
     "on-click": "activate",
   },
   "hyprland/window": {

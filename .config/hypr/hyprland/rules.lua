@@ -75,8 +75,23 @@ hl.window_rule({
     workspace = "special:passwords silent",
 })
 
+hl.window_rule({
+    match = { class = "^chrome-homeassistant\\.etotheipi\\.net.*$" },
+    workspace = "special:home silent",
+})
+
+hl.window_rule({
+    match = { class = "^chrome-frigate\\.etotheipi\\.net.*$" },
+    workspace = "special:home silent",
+})
+
+hl.window_rule({
+    match = { class = "^Spotify$" },
+    workspace = "special:spotify silent",
+})
+
 -- Scratchpads: never fade/dim their windows (overrides decoration.inactive_opacity = 0.5)
-for _, ws in ipairs({ "special:messages", "special:mail", "special:passwords" }) do
+for _, ws in ipairs({ "special:messages", "special:mail", "special:passwords", "special:home", "special:spotify" }) do
     hl.window_rule({
         name = "scratchpad-no-dim-" .. ws,
         match = { workspace = ws },

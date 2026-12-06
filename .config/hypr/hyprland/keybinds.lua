@@ -34,6 +34,8 @@ hl.bind(mod .. " + SHIFT + H", hl.dsp.workspace.move({ monitor = 0 }))
 hl.bind(mod .. " + M", hl.dsp.workspace.toggle_special("messages"))
 hl.bind(mod .. " + G", hl.dsp.workspace.toggle_special("mail"))
 hl.bind(mod .. " + P", hl.dsp.workspace.toggle_special("passwords"))
+hl.bind(mod .. " + H", hl.dsp.workspace.toggle_special("home"))
+hl.bind(mod .. " + S", hl.dsp.workspace.toggle_special("spotify"))
 -- Escape closes the open scratchpad; non_consuming (bindn) so apps still get Escape
 hl.bind("Escape", hl.dsp.exec_cmd("~/.config/hypr/scripts/close-special.sh"), { non_consuming = true })
 

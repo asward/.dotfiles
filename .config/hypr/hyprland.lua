@@ -15,7 +15,12 @@ hl.on("hyprland.start", function()
     hl.exec_cmd("bitwarden-desktop")
     hl.exec_cmd("discord")
     hl.exec_cmd("google-chrome-stable --profile-directory=Default --app-id=hpfldicfbfomlpcikngkocigghgafkph") -- Google Messages
-    hl.exec_cmd("google-chrome-stable --profile-directory=Default --app=https://mail.google.com/")         -- Gmail
+    hl.exec_cmd("google-chrome-stable --profile-directory=Default --app=https://mail.google.com/")          -- Gmail
+
+    hl.exec_cmd("google-chrome-stable --profile-directory=Default --app=https://homeassistant.etotheipi.net/") -- HA
+    hl.exec_cmd("google-chrome-stable --profile-directory=Default --app=https://frigate.etotheipi.net/")    -- Frigate
+
+    hl.exec_cmd("spotify-launcher")                                                                         -- Spotify
 end)
 
 require("./hyprland/monitors")

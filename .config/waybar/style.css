@@ -52,12 +52,12 @@ window#waybar {
   color: #888888;
 }
 
-/* Scratchpads (M / P) */
-#workspaces.scratch button {
+/* Scratchpads (Home / Gmail / ...) */
+#workspaces button.special {
   color: #888888;
 }
 
-#workspaces.scratch button.active {
+#workspaces button.special.active {
   background-color: #e5a50a;
   color: #000000;
   font-weight: bold;
